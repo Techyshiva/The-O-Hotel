@@ -1,0 +1,289 @@
+/* MOBILE */
+@media (max-width: 645px) {
+  header .nav .nav-links {
+    display: none;
+  }
+  .nav {
+    height: 75px;
+  }
+  .nav img {
+    height: 50px;
+    margin-left: 34px;
+    margin-top: 32px;
+  }
+  .nav-btn {
+    display: none;
+  }
+  .menu-btn {
+    display: block;
+  }
+  /*  */
+  .hero {
+    margin-top: 100px;
+    height: 800px;
+    margin-bottom: 0px;
+  }
+  .carosel {
+    width: 100%;
+    height: 375px;
+  }
+  /* SEAARCH FORM */
+  .search-form,
+  .search-container {
+    position: relative;
+  }
+  .search-container {
+    width: 100%;
+    height: 15%;
+    background-color: transparent;
+    padding: 50px;
+    border-radius: 8px;
+    margin-bottom: 0px;
+    box-shadow: 0 0px 0px transparent;
+  }
+  .search-form {
+    width: 120%;
+    height: 350px;
+    background-color: transparent;
+    padding: 40px;
+    margin-top: 0px;
+    border-radius: 8px;
+    display: block;
+    top: 0%;
+    transform: translate(-50%, -700px);
+    align-items: center;
+    clear: both;
+  }
+
+  .property-input {
+    width: 100%;
+    margin-bottom: 15px;
+  }
+  .date-input {
+    width: 49.5%;
+    padding: 10px;
+    margin-bottom: 15px;
+  }
+  .room-input {
+    width: 100%;
+    margin-bottom: 15px;
+  }
+  .promo-input {
+    width: 80%;
+    margin-bottom: 15px;
+  }
+  .promo-btn {
+    border: 0px solid black;
+    margin-left: 4px;
+    padding: 10px 22px;
+    font-size: 16px;
+  }
+  /*  */
+  .hotel-description,
+  section {
+    max-width: 540px;
+    margin-left: auto;
+    margin-right: auto;
+    clear: both;
+  }
+  .hotel-description {
+    margin-top: 0px;
+  }
+  /*  */
+  .heading-secondary {
+    clear: both;
+  }
+  .rooms {
+    height: auto;
+    margin-bottom: 100px;
+    max-width: 540px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .room-img {
+    width: 100%;
+    height: 300px;
+    background-size: cover;
+    margin-bottom: 30px;
+    float: left;
+  }
+  .read-more {
+    transform: translate(360px, -40px);
+  }
+
+  .room-heading-4 {
+    margin-top: 100px;
+  }
+  .room-img-4 {
+    margin-top: 370px;
+  }
+  .rooms h2 {
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .room-desc {
+    width: 100%;
+    height: 100%;
+    padding: 0px;
+    float: none;
+    padding-bottom: 20px;
+  }
+  .room-desc span {
+    width: 100%;
+    clear: both;
+  }
+  .room-info {
+    width: 500px;
+  }
+  .room-img-2 {
+    top: -400px;
+  }
+  .room-desc-2 {
+    position: relative;
+    top: 350px;
+    margin-bottom: 30px;
+  }
+  .room-img-3 {
+    margin-top: 200px;
+  }
+  .room-img-4 {
+    top: -680px;
+  }
+  .room-desc-4 {
+    position: relative;
+    top: 330px;
+  }
+
+  .room-card-1,
+  .room-card-3,
+  .room-card-4 {
+    height: auto;
+    clear: both;
+    margin-bottom: 20px;
+  }
+  .room-card-2 {
+    height: 450px;
+    clear: both;
+
+    margin-bottom: 20px;
+  }
+  .room-card-2 .room-img {
+    float: left;
+  }
+  .room-card-3 {
+    height: 450px;
+  }
+  .room-card-4 {
+    height: 450px;
+  }
+  /*  */
+  .func-wrapper {
+    max-width: 100%;
+    height: 800px;
+    margin-left: 30px;
+  }
+  .func-container {
+    height: 250px;
+    width: 80%;
+    gap: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+  }
+  .func-box {
+    margin-top: 30px;
+    height: auto;
+  }
+  .func-list {
+    list-style: none;
+    padding-right: 0%;
+    padding: 0;
+  }
+  .heading-secondary {
+    font-size: 42px;
+  }
+  /*  */
+  .gallery {
+    max-width: 90%;
+  }
+  .gallery-img img {
+    width: 49%;
+    margin: 0;
+  }
+  /*  */
+
+  .contact-box {
+    width: 100%;
+    margin-right: 150px;
+  }
+  .contact-box p {
+    font-size: 16px;
+  }
+  .contact-container {
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+  }
+  /*  */
+  .extra {
+    height: auto;
+    max-width: 100%;
+    background-color: #888888;
+  }
+  .extra-func {
+    width: 100%;
+    float: left;
+    padding: 50px 0px;
+  }
+  .extra-func ul li {
+    font-size: 18px;
+  }
+  .extra-func-2 {
+    background-color: white;
+  }
+  /*  */
+  footer {
+    max-width: 100%;
+    height: 80px;
+    background-color: #333333;
+    clear: both;
+    padding: 0.5px 0;
+  }
+  .footer-section {
+    margin-top: 10px;
+    max-width: 95%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .footer-section p {
+    color: #999999;
+    font-size: 14px;
+    margin-top: 0;
+  }
+}
+@media (max-width: 426px) {
+  body {
+    zoom: 65%;
+  }
+}
+@media (min-width: 645px) {
+  body {
+    zoom: 75%;
+  }
+}
+@media (min-width: 1790px) {
+  body {
+    zoom: 100%;
+  }
+  .search-form {
+    transform: translate(-50%, -52.5px);
+  }
+  .carosel {
+    width: 100%;
+    height: 975px;
+  }
+}

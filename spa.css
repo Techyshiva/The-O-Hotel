@@ -1,0 +1,46 @@
+.spa .heading-tertiary {
+  margin-bottom: 32px;
+}
+.spa .acco-rooms-desc-heading {
+  font-size: 18px;
+  margin-bottom: 0px;
+}
+.search-container {
+  display: none;
+}
+.custom-list-spa {
+  list-style: none;
+  padding: 0;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+.custom-list-spa li {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 0px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.custom-list-spa li ion-icon {
+  color: orange;
+  margin-right: 12px;
+  margin-top: 4px;
+  flex-shrink: 0;
+  font-size: 34px;
+}
+
+.custom-list-spa li span {
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.custom-list-spa li:hover span {
+  transform: translateX(10px);
+  color: orange;
+}
+@media (max-width: 645px) {
+  .hero {
+    height: 400px;
+  }
+}

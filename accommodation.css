@@ -1,0 +1,123 @@
+/*  */
+
+.acco-rooms {
+  max-width: 1440px;
+}
+.heading-tertiary {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #555555;
+  font-weight: 600;
+}
+.acco-rooms-desc-heading {
+  font-size: 22px;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: #999999;
+}
+.acco-rooms-desc-content {
+  font-size: 22px;
+  margin-bottom: 50px;
+  color: #999999;
+}
+
+.room-card-container {
+  max-width: 1440px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  column-gap: 40px;
+  row-gap: 100px;
+}
+
+.room-card-new {
+  width: 100%;
+  position: relative;
+}
+.room-card-new-img {
+  overflow: hidden;
+}
+
+.room-card-new-img img {
+  width: 100%;
+  margin-bottom: 24%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+.room-card-new:hover .room-card-new-img img {
+  transform: scale(1.05);
+}
+.room-card-new-box {
+  background-color: black;
+  width: 80%;
+  padding: 5%;
+  height: 35%;
+  margin-left: auto;
+  margin-right: auto;
+  box-sizing: content-box;
+  position: absolute;
+  border-top: 5px solid #e0b806;
+  transition: width 0.3s ease-in-out;
+  top: 50%;
+  left: 5%;
+  right: 5%;
+  overflow: visible;
+}
+.room-card-new-box::after {
+  content: "";
+  position: absolute;
+  top: -5px;
+  left: 50%;
+  transform: translateX(-50%);
+  height: 5px;
+  width: 0%;
+  background-color: white;
+  transition: width 0.4s ease-in-out;
+  z-index: 1;
+}
+
+.room-card-new:hover .room-card-new-box::after {
+  width: 100%;
+}
+
+.room-card-new-box p {
+  text-align: center;
+}
+.room-card-new-box-heading {
+  font-size: 26px;
+  font-weight: 500;
+  text-transform: uppercase;
+  margin-bottom: 4%;
+}
+.room-card-new-box-desc {
+  font-size: 19px;
+  font-weight: 400;
+}
+.room-card-new-4 .room-card-new-box {
+  height: 50%;
+}
+
+@media (max-width: 645px) {
+  .acco-rooms {
+    width: 570px;
+  }
+
+  .dining .heading-secondary {
+    font-size: 27px;
+    margin-top: 30px;
+    margin-bottom: 18px;
+  }
+  .dining .heading-tertiary {
+    font-size: 19px;
+    margin-bottom: 16px;
+  }
+  .dining .acco-rooms-desc-heading {
+    margin-bottom: 8px;
+    font-size: 14px;
+  }
+  .room-card-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    row-gap: 100px;
+  }
+}

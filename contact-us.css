@@ -1,0 +1,13 @@
+#contact-us {
+  margin-bottom: 20px;
+}
+
+.contact-us-container {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+}
+@media (max-width: 644px) {
+  .contact-us-container {
+    grid-template-columns: 1fr;
+  }
+}

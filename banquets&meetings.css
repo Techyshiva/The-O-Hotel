@@ -1,0 +1,143 @@
+.banquet-hero .carosel {
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  animation: banquetSlider 57s infinite;
+}
+
+@keyframes banquetSlider {
+  0% {
+    background-image: url("material/banquets/carosel/carosel1.png");
+  }
+  5.26% {
+    background-image: url("material/banquets/carosel/carosel2.png");
+  }
+  10.52% {
+    background-image: url("material/banquets/carosel/carosel3.png");
+  }
+  15.78% {
+    background-image: url("material/banquets/carosel/carosel4.png");
+  }
+  21.04% {
+    background-image: url("material/banquets/carosel/carosel5.png");
+  }
+  26.30% {
+    background-image: url("material/banquets/carosel/carosel6.png");
+  }
+  31.56% {
+    background-image: url("material/banquets/carosel/carosel7.png");
+  }
+  36.82% {
+    background-image: url("material/banquets/carosel/carosel8.png");
+  }
+  42.08% {
+    background-image: url("material/banquets/carosel/carosel9.png");
+  }
+  47.34% {
+    background-image: url("material/banquets/carosel/carosel10.png");
+  }
+  52.60% {
+    background-image: url("material/banquets/carosel/carosel11.png");
+  }
+  57.86% {
+    background-image: url("material/banquets/carosel/carosel12.png");
+  }
+  63.12% {
+    background-image: url("material/banquets/carosel/carosel13.png");
+  }
+  68.38% {
+    background-image: url("material/banquets/carosel/carosel14.png");
+  }
+  73.64% {
+    background-image: url("material/banquets/carosel/carosel15.png");
+  }
+  78.90% {
+    background-image: url("material/banquets/carosel/carosel16.png");
+  }
+  84.16% {
+    background-image: url("material/banquets/carosel/carosel17.png");
+  }
+  89.42% {
+    background-image: url("material/banquets/carosel/carosel18.png");
+  }
+  94.68% {
+    background-image: url("material/banquets/carosel/carosel19.png");
+  }
+  100% {
+    background-image: url("material/banquets/carosel/carosel11.png");
+  }
+}
+
+.banquets .banquets-desc {
+  margin-bottom: 20px;
+}
+.banquets .room-card-container {
+  grid-template-columns: 1fr 1fr;
+}
+.banquets .room-card-container .room-card-new-box {
+  top: 65%;
+  height: 30%;
+}
+.banquets .room-card-new-box-heading {
+  margin-bottom: 2%;
+  font-weight: 600;
+}
+.inquire-btn {
+  margin-left: auto;
+  margin-right: 60px;
+  margin-bottom: 40px;
+  padding: 12px 20px;
+  border: 0px solid black;
+  font-size: 20px;
+  text-transform: uppercase;
+  color: rgb(255, 255, 255);
+  background-color: red;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.inquire-btn:hover {
+  box-shadow: 0px 2px 10px #888888;
+}
+@media (max-width: 645px) {
+  .hero {
+    margin-top: 100px;
+    height: 400px;
+    margin-bottom: 0px;
+  }
+  .banquets-hero {
+    height: 450px;
+  }
+  .banquets {
+    width: 500px;
+    clear: both;
+    height: 2200px;
+  }
+  .banquets .heading-secondary {
+    font-size: 28px;
+  }
+  .banquets .heading-tertiary {
+    font-size: 20px;
+  }
+  .banquets .banquets-desc {
+    font-size: 18px;
+  }
+
+  .banquets .room-card-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    row-gap: 140px;
+  }
+  .banquets .room-card-container .room-card-new-box {
+    top: 65%;
+    height: 40%;
+  }
+  .banquets
+    .room-card-container
+    .room-card-new:nth-child(2)
+    .room-card-new-box {
+    height: 60%;
+  }
+  .room-card-container .room-card-new:nth-child(2) {
+    margin-bottom: 100px;
+  }
+}

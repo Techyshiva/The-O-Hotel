@@ -1,0 +1,111 @@
+.offer-container {
+  margin-top: 50px;
+}
+.offer-heading {
+  color: orange;
+  text-transform: uppercase;
+  font-size: 32px;
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+.offer-box {
+  padding: 20px;
+  border: 1px solid black;
+  display: grid;
+  column-gap: 40px;
+  grid-template-columns: 1fr 1.4fr 1fr;
+}
+.offer-img img {
+  width: 550px;
+}
+
+.offer-txt p {
+  font-size: 20px;
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+.offer-txt p:nth-child(2) {
+  font-weight: 600;
+}
+
+.custom-list {
+  list-style: none;
+  padding: 0;
+}
+
+.custom-list li {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 10px;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.custom-list li ion-icon {
+  color: orange;
+  margin-right: 12px;
+  margin-top: 4px;
+  flex-shrink: 0;
+  font-size: 18px;
+}
+
+.custom-list li span {
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.custom-list li:hover span {
+  transform: translateX(10px);
+  color: orange;
+}
+
+.presidential-plus ul li {
+  line-height: 1.4;
+}
+
+.offer-cta {
+  background-color: rgb(44, 44, 44);
+  height: 250px;
+}
+.book-now-btn,
+.call-now-btn {
+  margin: 20px 70px;
+  margin-top: 40px;
+  padding: 15px 20px;
+  border: none;
+  font-size: 20px;
+  text-transform: uppercase;
+  color: #ffffff;
+  background-color: #ff0000;
+  cursor: pointer;
+
+  transition: all 0.1s ease-in-out;
+  clear: both;
+}
+
+.book-now-btn:hover,
+.call-now-btn:hover {
+  color: #555555;
+}
+.call-now-btn {
+  padding: 15px 36px;
+}
+@media (max-width: 645px) {
+  .offer-box {
+    padding: 20px;
+    row-gap: 20px;
+    grid-template-columns: 1fr;
+  }
+  .offer-img img {
+    width: 530px;
+  }
+  .book-now-btn,
+  .call-now-btn {
+    margin: 10px 40px;
+    margin-top: 40px;
+    padding: 15px 150px;
+    border: 0px solid red;
+  }
+  .call-now-btn {
+    padding: 15px 167px;
+  }
+}

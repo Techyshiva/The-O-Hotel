@@ -1,0 +1,529 @@
+header {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+/* ::before
+title */
+.nav-blur-bcg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100px;
+  width: 100%;
+  z-index: 999;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+  background-color: rgba(255, 255, 255, 0.6) !important;
+  backdrop-filter: saturate(180%) blur(20px) !important;
+  /* For Safari support */
+}
+
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100px;
+  width: 100%;
+  background-color: blur;
+  display: flex;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* LOGO */
+.nav img {
+  height: 80px;
+  margin: 10px 20px;
+}
+
+/* NAV LINKS */
+.nav-links {
+  list-style: none;
+  margin-left: 200px;
+}
+.nav-links li {
+  display: inline-block;
+  position: relative;
+  margin-left: 50px;
+}
+.nav-links li a {
+  color: rgb(88, 89, 91);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 18px;
+}
+ul.nav-links li::after {
+  background-color: rgb(84, 85, 84) !important;
+}
+/* Create the dot */
+.nav-links li::after {
+  content: ""; /* Must have content to show up */
+  position: absolute;
+  height: 4px;
+  width: 4px;
+  margin-left: 28px;
+  top: 50%;
+  transform: translateY(-50%); /* Perfectly centers the dot vertically */
+  background-color: rgb(84, 85, 84) !important;
+  border-radius: 50%;
+}
+
+.nav-links li:last-child::after {
+  display: none;
+}
+
+/* Nav btn */
+
+.nav-btn {
+  margin-left: auto;
+  margin-right: 60px;
+  padding: 12px 24px;
+  border: 0px solid black;
+  font-size: 18px;
+  color: rgb(255, 255, 255);
+  background-color: red;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.menu-btn {
+  margin-left: auto;
+  margin-right: 50px;
+  margin-top: 28px;
+  border: 0px solid black;
+  font-size: 46px;
+  color: rgb(137, 140, 147);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: none;
+}
+
+/* 
+CAROSEL
+
+*/
+
+.hero {
+  height: auto;
+  max-width: 100%;
+  margin-bottom: 100px;
+}
+.carosel {
+  width: 100%;
+  height: 140vh; /* Adjust height as needed */
+  background-size: cover;
+  background-position: center;
+  transition: filter 1.8s ease-in-out;
+  animation: backgroundSlider 39s infinite; /* 3 seconds per image (13 * 3 = 39) */
+}
+
+@keyframes backgroundSlider {
+  0% {
+    background-image: url("material/carosel/carosel1.png");
+  }
+  7.70% {
+    background-image: url("material/carosel/carosel2.png");
+  }
+  15.39% {
+    background-image: url("material/carosel/carosel3.png");
+  }
+  23.08% {
+    background-image: url("material/carosel/carosel4.png");
+  }
+  30.77% {
+    background-image: url("material/carosel/carosel5.png");
+  }
+  38.46% {
+    background-image: url("material/carosel/carosel6.png");
+  }
+  46.15% {
+    background-image: url("material/carosel/carosel7.png");
+  }
+  53.84% {
+    background-image: url("material/carosel/carosel8.png");
+  }
+  61.53% {
+    background-image: url("material/carosel/carosel9.png");
+  }
+  69.22% {
+    background-image: url("material/carosel/carosel10.png");
+  }
+  76.91% {
+    background-image: url("material/carosel/carosel11.png");
+  }
+  84.60% {
+    background-image: url("material/carosel/carosel12.png");
+  }
+
+  100% {
+    background-image: url("material/carosel/carosel13.png");
+  }
+}
+
+.search-container {
+  position: absolute;
+  width: 75%;
+  height: 15%;
+  top: 90%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgba(255, 255, 255, 0.8);
+  padding: 50px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+.search-form {
+  position: absolute;
+  width: 98%;
+  height: 80%;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgba(255, 255, 255, 0.8);
+  padding: 40px;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.label {
+  font-size: 16px;
+  margin-right: 50%;
+  font-weight: 350;
+}
+.property-input {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border: 0.5px solid rgb(90, 90, 90);
+  border-radius: 6px;
+}
+.date-input {
+  width: 48%;
+  padding: 10px;
+  font-size: 16px;
+  border: 0.5px solid rgb(90, 90, 90);
+  border-radius: 6px;
+}
+.room-input {
+  width: 100%;
+  padding: 10px;
+  padding-right: 140px;
+  font-size: 16px;
+  border: 0.5px solid rgb(90, 90, 90);
+  border-radius: 6px;
+}
+.promo-input {
+  width: 75%;
+  padding: 10px;
+  font-size: 16px;
+  border: 0.5px solid rgb(90, 90, 90);
+  border-radius: 6px;
+}
+.promo-btn {
+  border: 0px solid black;
+  margin-left: 4px;
+  padding: 10px;
+  font-size: 16px;
+  color: rgb(255, 255, 255);
+  background-color: black;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+/* HOTEL DESCRIPTION */
+.hotel-description,
+section {
+  height: auto;
+  margin-bottom: 100px;
+  max-width: 1440px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.heading-secondary {
+  font-size: 49px;
+  margin-bottom: 30px;
+  color: rgb(88, 89, 91);
+  font-weight: 100;
+  position: relative;
+  text-transform: uppercase;
+}
+.content {
+  text-align: justify;
+  font-size: 22px;
+  color: #888888;
+}
+.location {
+  margin-top: 20px;
+}
+
+.heading-secondary::before {
+  content: "";
+  display: block;
+  width: 9999px;
+  height: 1px;
+  position: absolute;
+  top: 50%;
+  right: calc(100% + 40px);
+  background: rgb(72, 72, 72);
+}
+/* ROOMS SECTION */
+.rooms {
+  height: auto;
+  margin-bottom: 100px;
+  max-width: 1490px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.rooms h2 {
+  max-width: 1440px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.room-cards {
+  width: 100%;
+  height: 500px;
+  margin-top: 0;
+}
+.room-card-1 {
+  height: 400px;
+}
+.room-card-1 .room-img {
+  background-image: url(material/room/room1.png);
+}
+.room-card-2 {
+  height: 525px;
+}
+.room-card-2 .room-img {
+  background-image: url(material/room/room2.png);
+}
+.room-card-3 {
+  height: 500px;
+}
+.room-card-3 .room-img {
+  background-image: url(material/room/room3.png);
+}
+.room-card-4 {
+  height: 525px;
+}
+.room-card-4 .room-img {
+  background-image: url(material/room/room4.png);
+}
+
+.room-img {
+  width: 50%;
+  height: 100%;
+  background-size: cover;
+  float: left;
+}
+
+.room-img {
+  position: relative;
+}
+
+.read-more {
+  position: absolute;
+  font-size: 20px;
+  color: white;
+  background-color: red;
+  border: none;
+  padding: 10px 22px;
+  bottom: 0;
+  transform: translate(550px, -40px);
+}
+.room-cards .room-desc {
+  width: 50%;
+  height: 100%;
+  padding: 40px;
+  float: left;
+}
+.room-heading {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+.room-info {
+  font-size: 20px;
+  line-height: 1.6;
+  font-weight: 400;
+  color: #888888;
+}
+
+/* SECTION FUNCTIONALITIES */
+.func-wrapper {
+  max-width: 100%;
+  background-color: #f2f4f7;
+  height: auto;
+  margin-bottom: 100px;
+}
+.func {
+  height: auto;
+  margin-bottom: 50px;
+  max-width: 1440px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 50px 0;
+}
+.func-container {
+  height: 250px;
+  width: 100%;
+  display: flex;
+  gap: 23%;
+  justify-content: start;
+}
+.func-box {
+  margin-top: 50px;
+  height: auto;
+}
+.func-list {
+  list-style: none;
+  /* Removes the default bullet */
+  padding-right: 30%;
+  padding: 0;
+}
+
+.func-list li {
+  display: flex; /* Uses Flexbox for perfect vertical alignment */
+  align-items: center;
+  font-size: 18px;
+  margin-bottom: 12px;
+  color: #888888;
+}
+
+.func-list li ion-icon {
+  margin-right: 10px; /* Space between icon and text */
+  color: #888888;
+  font-size: 20px; /* You can change the icon size here! */
+  flex-shrink: 0; /* Prevents the icon from squishing if text is long */
+}
+
+/* SECTION GALLERY */
+
+.gallery {
+  max-width: 1440px;
+  height: auto;
+  margin-bottom: 100px;
+}
+.gallery-img {
+  margin-bottom: 10px;
+}
+.gallery-img img {
+  width: 24.5%;
+  margin: 0;
+}
+.gallery-btn {
+  font-size: 20px;
+  color: white;
+  margin: 20px;
+  background-color: red;
+  border: none;
+  border-radius: 2px;
+  padding: 12px 28px;
+}
+/* SECTION CONTAC */
+.contact-container {
+  height: auto;
+  display: flex;
+  gap: 30px;
+}
+.contact-box {
+  width: 26%;
+  margin-right: 150px;
+}
+.contact-box p {
+  font-size: 20px;
+  color: #888888;
+  text-transform: uppercase;
+}
+.contact-box ion-icon {
+  padding: 24px;
+  font-size: 34px;
+  margin-bottom: 20px;
+  background-color: rgb(255, 209, 5);
+}
+
+/* SECTION SOCIAL */
+.social {
+  margin-bottom: 100px;
+}
+.social-container {
+  height: auto;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.social-container ion-icon {
+  font-size: 36px;
+  padding: 16px;
+  border-radius: 50%;
+  transition: 0.3s all;
+}
+.social-container a img {
+  width: 100%;
+  margin-right: 40px;
+  box-shadow: 0px 1px 15px #e7e7e7;
+
+  transition: 0.3s all;
+}
+.social-container a ion-icon:hover,
+.social-container a img:hover {
+  box-shadow: 0px 2px 15px #888888;
+}
+/* SECTION_MAP */
+.map {
+  max-width: 100%;
+  margin-bottom: 50px;
+}
+/* SECTION_Extra */
+.extra {
+  height: auto;
+  max-width: 1490px;
+  background-color: #888888;
+}
+.extra-func {
+  width: 33.33%;
+  float: left;
+  padding: 50px 0px;
+  background-color: rgb(242, 244, 247);
+}
+.extra-heading {
+  margin-left: 58px;
+  font-size: 32px;
+  color: #58595b;
+  text-transform: uppercase;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+.extra-func-2 {
+  background-color: transparent;
+}
+.extra-func ul {
+  margin-left: 58px;
+}
+.extra-func ul li {
+  font-size: 20px;
+  color: #888888;
+  margin-bottom: 16px;
+}
+/* FOOTER SECTION */
+footer {
+  max-width: 100%;
+  height: 80px;
+  background-color: #333333;
+  clear: both;
+}
+.footer-section {
+  max-width: 1440px;
+  display: flex;
+  justify-content: space-between;
+}
+.footer-section p {
+  color: #999999;
+  font-size: 18px;
+  margin-top: 28px;
+}

@@ -1,0 +1,18 @@
+.gallery-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  column-gap: 40px;
+  row-gap: 20px;
+}
+.gallery-container img {
+  height: 230px;
+}
+@media (max-width: 645px) {
+  .gallery-container {
+    grid-template-columns: 1fr;
+    row-gap: 10px;
+  }
+  .gallery-container img {
+    height: 285px;
+  }
+}
